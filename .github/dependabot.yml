@@ -1,7 +1,7 @@
 # Managed by Terraform in seo-meow/infra (github/dependabot.tf). Do not edit here:
 # Terraform reverts changes on the next apply. Change `dependabot` in github/repositories.tf.
 #
-# Version updates come weekly, in grouped PRs: `minor-and-patch` and `major`.
+# Version updates come monthly, in grouped PRs: `minor-and-patch` and `major`.
 # Security updates do not wait for the schedule: Dependabot opens them on the day of the
 # advisory (org security config `seo-meow`). `cooldown` and `open-pull-requests-limit` do not
 # apply to them. Majors stay out of the `security` group, so a breaking fix gets its own PR.
@@ -37,8 +37,7 @@
   "open-pull-requests-limit": 3
   "package-ecosystem": "cargo"
   "schedule":
-    "day": "monday"
-    "interval": "weekly"
+    "interval": "monthly"
     "time": "06:00"
     "timezone": "Europe/Moscow"
 - "commit-message":
@@ -72,8 +71,7 @@
   "open-pull-requests-limit": 3
   "package-ecosystem": "github-actions"
   "schedule":
-    "day": "monday"
-    "interval": "weekly"
+    "interval": "monthly"
     "time": "06:00"
     "timezone": "Europe/Moscow"
 "version": 2
